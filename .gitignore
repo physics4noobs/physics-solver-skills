@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Build / distribution
+dist/
+build/
+*.skill
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Evaluation workspaces (skill-creator)
+*-workspace/
+evals/
